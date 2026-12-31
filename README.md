@@ -1,191 +1,69 @@
 # Hi, I'm Anas Ali 👋
 
-### AI-Focused Full-Stack Software Engineer
+### Full-Stack & AI Engineer | Product ownership from idea to production
 
-Building scalable web applications, AI-powered products, and intelligent automation systems.
+I build production SaaS applications, AI-powered workflows and reliable web systems.
 
-With **3+ years of professional experience**, I specialize in developing modern software solutions that combine robust backend architectures, intuitive user experiences, and Large Language Models (LLMs) to solve real-world business problems.
+**3+ years of software engineering experience** · **Remote-first** · **Pakistan (UTC+5)**
 
----
-
-##  About Me
-
-*  3+ years of experience in software engineering
-*  Building AI-powered applications using LLMs and OpenAI APIs
-*  Developing scalable full-stack applications with React, Next.js, NestJS, and Node.js
-*  Creating automation systems, workflow solutions, and data pipelines
-*  Teaching and mentoring aspiring software engineers
-*  Currently exploring AI Agents, RAG systems, and autonomous workflows
+[Portfolio](https://anasali.dev) · [LinkedIn](https://linkedin.com/in/anasali3673/) · [Email](mailto:anasali.techxpert@gmail.com)
 
 ---
 
-##  Core Technologies
+## Featured product: [AdShort.ai](https://adshort.ai)
 
-### Frontend
+**Sole Engineer & Project Lead** — AI advertising automation SaaS for an international client.
 
-* React.js
-* Next.js
-* TypeScript
-* JavaScript (ES6+)
-* Tailwind CSS
+I took the product from an empty repository to a live multi-tenant SaaS with paying customers, working directly with the client throughout requirements, architecture, delivery and deployment.
 
-### Backend
+- Built the customer dashboard, reusable UI, REST APIs and AI-powered video generation workflows.
+- Developed autonomous agents that generate, schedule and publish content, including validation, retry and recovery logic.
+- Implemented Stripe subscriptions and credit accounting, OAuth integrations and tenant isolation.
+- Built a suite of **670+ automated tests** and managed staging and AWS production deployment.
 
-* Node.js
-* NestJS
-* Express.js
-* REST APIs
+`Next.js` · `React` · `TypeScript` · `Node.js` · `MongoDB` · `Gemini` · `Vertex AI` · `Stripe` · `AWS`
 
-### Databases
+[Explore the live product](https://adshort.ai)
 
-* MongoDB
-* MySQL
-* Firebase
+## Selected public engineering work
 
-### AI & Automation
+| Project | What it demonstrates |
+| --- | --- |
+| **[Hiring Review Chatbot](https://github.com/Anas-Ali-3673/hiring-review-chatbot)** | Evidence-based résumé review using Gemini, verified citations, deterministic TypeScript scoring, Vitest tests and Excel exports. [Screenshots and setup](https://github.com/Anas-Ali-3673/hiring-review-chatbot#screenshots) |
+| **[Network Failure Simulator](https://github.com/Anas-Ali-3673/Simulate-Real-World-Failures-in-a-Tiny-Web-App)** | Next.js application demonstrating timeout handling, HTTP 503 failure injection and structured diagnostic logs. |
+| **[PDF-to-Speech](https://github.com/Anas-Ali-3673/pdf-speech)** | Document parsing, Deepgram text-to-speech integration and real-time audio delivery over WebSockets. |
 
-* OpenAI APIs
-* Large Language Models (LLMs)
-* Prompt Engineering
-* RAG Applications
+## Other product experience
 
-### Tools & Platforms
+| Product | My engineering work |
+| --- | --- |
+| **PayOn** | Production restaurant ordering and payments across five brands from one codebase. Responsive Next.js interfaces, checkout, split billing, Arabic RTL and automated testing. |
+| **AslasChat** | Retrieval-augmented chatbot platform with secure APIs, lead extraction, conversational interfaces and dashboards. |
+| **AI Interview Platform** | Full-stack recruitment workflows, applicant tracking, AI interviews and candidate assessment. |
+| **[Chinioti Wooden Art](https://www.chiniotiwoodenart.com/)** | Responsive Next.js e-commerce website with server-side rendering and SEO. |
 
-* Git & GitHub
-* Docker
-* Postman
-* Stripe
-* Firebase
+Client project source code is not published here. I share public demonstrations and technical write-ups where appropriate.
 
----
+## Technical toolkit
 
-##  What I Build
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, Tailwind CSS, shadcn/ui |
+| Backend | Node.js, NestJS, Express, REST APIs |
+| AI | Gemini, OpenAI, Vertex AI, RAG, agent workflows, structured outputs |
+| Data | MongoDB, PostgreSQL, MySQL |
+| SaaS | Stripe, OAuth, JWT, RBAC, multi-tenant architecture |
+| Quality & delivery | Vitest, Playwright, GitHub Actions, AWS, Vercel |
 
-###  AI-Powered Applications
+## How I work
 
-* LLM-based workflows and automation systems
-* Research paper analysis and annotation platforms
-* Intelligent classification and information extraction solutions
-* AI-assisted productivity tools
-
-###  SaaS & Web Platforms
-
-* Full-stack web applications
-* Subscription and payment systems
-* Real-time collaboration platforms
-* Scalable backend services
-
-###  Automation Solutions
-
-* Data extraction pipelines
-* Workflow automation systems
-* Browser automation and testing tools
-* Process optimization solutions
+- Own features from customer requirements to production and maintenance.
+- Build AI systems with explicit validation, error handling and tests.
+- Communicate directly with clients and technical teams, making trade-offs clear.
+- Prefer maintainable architecture and small, verifiable releases over shortcuts.
 
 ---
 
-##  Featured Projects
+**Open to remote Full-Stack Engineer, AI Engineer and product engineering opportunities.**
 
-###  AdShort AI
-
-**AI-Powered Short-Form Advertisement Generation Platform**
-
-Built an AI-driven marketing platform for an international client that automates short-form video creation and publishing workflows.
-
-**Key Highlights**
-
-* Developed scalable APIs for content generation, scheduling, and publishing using Next.js, TypeScript, and MongoDB.
-* Integrated Gemini and Vertex AI to automate ad creation workflows and multilingual content generation.
-* Reduced content delivery time by **60%** through automated processing pipelines.
-* Decreased manual marketing effort by **75%** with AI-assisted content creation and publishing.
-* Enabled scalable campaign execution across multiple languages and distribution channels.
-
-**Tech Stack:** Next.js • TypeScript • MongoDB • Gemini AI • Vertex AI
-
----
-
-###  AslasChat
-
-**AI-Powered Chatbot SaaS Platform**
-
-Designed and developed a SaaS platform that enables businesses to create, deploy, and manage AI-powered chatbots.
-
-**Key Highlights**
-
-* Built secure REST APIs using NestJS with Firebase Authentication and role-based access control.
-* Integrated Google Gemini AI for intelligent lead extraction and customer interaction automation.
-* Implemented real-time chat experiences, analytics dashboards, and chatbot management tools.
-* Developed scalable backend architecture supporting multiple organizations and chatbot instances.
-
-**Tech Stack:** NestJS • Next.js • MongoDB • Firebase • Google Gemini AI
-
----
-
-###  AI Interview Platform
-
-**Automated Candidate Assessment & Evaluation System**
-
-Developed an AI-driven recruitment platform that streamlines technical screening and candidate evaluation.
-
-**Key Highlights**
-
-* Implemented AI-powered question generation and automated interview workflows.
-* Built ATS functionality with role-based authentication and multilingual support.
-* Developed candidate scoring algorithms and weighted evaluation systems for automated shortlisting.
-* Reduced screening time by **60%** through intelligent automation and instant candidate assessment.
-* Enabled 24/7 interview availability without manual scheduling constraints.
-
-**Tech Stack:** Next.js • NestJS • MongoDB • Firebase • REST APIs
-
----
-
-###  Chinioti Wooden Art
-
-**Modern E-Commerce Platform**
-
-Built a high-performance e-commerce platform for showcasing and selling handcrafted wooden furniture.
-
-**Key Highlights**
-
-* Developed SEO-friendly server-side rendered architecture using Next.js.
-* Implemented optimized product catalog, order management, and dynamic rendering workflows.
-* Designed efficient MongoDB schemas with indexed queries and aggregation pipelines.
-* Improved page performance through image optimization and scalable frontend architecture.
-* Enhanced user experience with responsive design and streamlined shopping flows.
-
-**Tech Stack:** Next.js • Node.js • MongoDB • Tailwind CSS
-
-
----
-
-##  Current Focus
-
-* AI Agents & Autonomous Systems
-* Retrieval-Augmented Generation (RAG)
-* LLM Evaluation & Optimization
-* Distributed Backend Architectures
-* Scalable SaaS Products
-
----
-
-##  Open to Collaborate On
-
-* AI Products & Agentic Systems
-* LLM Applications
-* SaaS Platforms
-* Automation Solutions
-* Open Source Projects
-
----
-
-##  Connect
-
- LinkedIn: [www.linkedin.com/in/anas-ali-356524351](http://www.linkedin.com/in/anas-ali-356524351)
-
- Email: [anasali.techxpert@gmail.com](mailto:anasali.techxpert@gmail.com)
-
----
-
-###  Beyond Coding
-
-When I'm not building software, you'll find me exploring emerging AI technologies, mentoring developers, enjoying Punjabi cuisine, or discovering new music.
+[View my portfolio](https://anasali.dev) · [Connect on LinkedIn](https://linkedin.com/in/anasali3673/) · [Get in touch](mailto:anasali.techxpert@gmail.com)
