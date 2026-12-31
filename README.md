@@ -12,7 +12,7 @@ I build production SaaS applications, AI-powered workflows and reliable web syst
 
 ## Featured product: [AdShort.ai](https://adshort.ai)
 
-**Sole Engineer & Project Lead** — AI advertising automation SaaS for an international client.
+**Sole Engineer & Project Lead**  AI advertising automation SaaS for an international client.
 
 I took the product from an empty repository to a live multi-tenant SaaS with paying customers, working directly with the client throughout requirements, architecture, delivery and deployment.
 
