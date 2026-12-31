@@ -23,12 +23,13 @@ I took the product from an empty repository to a live multi-tenant SaaS with pay
 
 `Next.js` · `React` · `TypeScript` · `Node.js` · `MongoDB` · `Gemini` · `Vertex AI` · `Stripe` · `AWS`
 
-[Explore the live product](https://adshort.ai)
+[Explore the live product](https://adshort.ai) · [Engineering case study](https://github.com/Anas-Ali-3673/adshort-ai-engineering-case-study)
 
 ## Selected public engineering work
 
 | Project | What it demonstrates |
 | --- | --- |
+| **[Agent Workflow Lab](https://github.com/Anas-Ali-3673/agent-workflow-lab)** | AI-assisted, runnable TypeScript/Node.js portfolio demonstration: persistent jobs, idempotent credits, retries, lease recovery, mock provider, dashboard and 13 automated tests. |
 | **[Hiring Review Chatbot](https://github.com/Anas-Ali-3673/hiring-review-chatbot)** | Evidence-based résumé review using Gemini, verified citations, deterministic TypeScript scoring, Vitest tests and Excel exports. [Screenshots and setup](https://github.com/Anas-Ali-3673/hiring-review-chatbot#screenshots) |
 | **[Network Failure Simulator](https://github.com/Anas-Ali-3673/Simulate-Real-World-Failures-in-a-Tiny-Web-App)** | Next.js application demonstrating timeout handling, HTTP 503 failure injection and structured diagnostic logs. |
 | **[PDF-to-Speech](https://github.com/Anas-Ali-3673/pdf-speech)** | Document parsing, Deepgram text-to-speech integration and real-time audio delivery over WebSockets. |
